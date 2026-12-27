@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.20.0] — 2026-12-27
+
 ### Changed
 
 - **Documentos legales: paquete jurídico v1.5.** Las páginas legales publicaban el juego del 6 de agosto, que mostraba la razón social, el R.F.C. y el domicilio sin rellenar. Ahora publican la versión 1.5 revisada por el despacho (25 de agosto de 2026), con los datos de Geminis Labs Latam, S.A.P.I de C.V.: aviso de privacidad integral, términos de uso, aviso legal y la política de cookies de NEXUS. Cada documento muestra su titular y su versión
