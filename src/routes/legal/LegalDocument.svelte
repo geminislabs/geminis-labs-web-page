@@ -152,7 +152,13 @@
 		<div class="tos-hero-inner">
 			<span class="tos-eyebrow">Legal</span>
 			<h1 class="tos-h1">{doc.titulo}</h1>
+			{#if doc.subtitulo}
+				<p class="tos-subtitle">{doc.subtitulo}</p>
+			{/if}
 			<div class="tos-meta">
+				{#if doc.version}
+					<span class="tos-meta-item">Versión {doc.version}</span>
+				{/if}
 				<span class="tos-meta-item">Última actualización: {doc.actualizado}</span>
 			</div>
 		</div>
@@ -173,9 +179,11 @@
 		</nav>
 
 		<main class="tos-content">
-			<div class="tos-intro">
-				{@render blocks(doc.intro)}
-			</div>
+			{#if doc.intro.length}
+				<div class="tos-intro">
+					{@render blocks(doc.intro)}
+				</div>
+			{/if}
 
 			{#each doc.secciones as s (s.id)}
 				<section id={s.id} class="tos-section">

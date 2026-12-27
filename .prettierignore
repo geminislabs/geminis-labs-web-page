@@ -10,6 +10,11 @@ bun.lockb
 /graphify-out/
 .gitleaks.toml
 
+# Generados por geminislabs-legal/scripts/generar.py. Su --verificar compara
+# byte a byte: si Prettier los reformatea, deja de poder probar que lo publicado
+# sale del paquete jurídico.
+/src/routes/legal/content/
+
 # Configuración local de herramientas de asistencia. Está en .gitignore, pero
 # Prettier lo revisaba igualmente y hacía fallar `npm run lint` en local.
 .claude/

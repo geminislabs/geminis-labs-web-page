@@ -42,6 +42,13 @@
 	letter-spacing: -0.01em;
 }
 
+.tos-subtitle {
+	font-family: 'Outfit', sans-serif;
+	font-size: 0.9375rem;
+	color: #475569;
+	margin: -0.5rem 0 1rem;
+}
+
 .tos-meta {
 	display: flex;
 	align-items: center;

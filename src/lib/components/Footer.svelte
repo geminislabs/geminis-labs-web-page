@@ -71,10 +71,13 @@
 			<div class="footer-col">
 				<h4 class="footer-col-title">Legal</h4>
 				<ul class="footer-links">
-					<li><a href="/legal/privacidad">Política de Privacidad</a></li>
+					<li><a href="/legal/privacidad">Aviso de Privacidad</a></li>
 					<li><a href="/legal/terminos">Términos de Uso</a></li>
 					<li><a href="/legal/aviso-legal">Aviso Legal</a></li>
 					<li><a href="/legal/cookies">Política de Cookies</a></li>
+					<li><a href="/legal/nexus/privacidad">Aviso de Privacidad NEXUS</a></li>
+					<li><a href="/legal/nexus/terminos">Términos NEXUS</a></li>
+					<li><a href="/legal/orion/condiciones">Condiciones API Orion</a></li>
 				</ul>
 			</div>
 		</div>
