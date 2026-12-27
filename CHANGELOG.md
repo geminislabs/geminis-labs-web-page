@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Documentos legales: paquete jurídico v1.5.** Las páginas legales publicaban el juego del 6 de agosto, que mostraba la razón social, el R.F.C. y el domicilio sin rellenar. Ahora publican la versión 1.5 revisada por el despacho (25 de agosto de 2026), con los datos de Geminis Labs Latam, S.A.P.I de C.V.: aviso de privacidad integral, términos de uso, aviso legal y la política de cookies de NEXUS. Cada documento muestra su titular y su versión
+
+### Added
+
+- **Documentos legales de NEXUS y Orion.** Páginas nuevas para el aviso de privacidad y los términos y condiciones de NEXUS (`/legal/nexus/privacidad` y `/legal/nexus/terminos`) y para las condiciones de uso de la API Orion (`/legal/orion/condiciones`), enlazadas en el pie de página
+
+### Removed
+
+- **Los .docx legales del repo.** Los originales del despacho pasan a un repo privado; aquí solo queda lo que se publica
+
 ## [1.19.1] — 2026-11-25
 
 ### Fixed
