@@ -30,18 +30,29 @@
    git push origin develop
    ```
 
-3. Create and push an annotated tag:
+3. Wait for CI to pass on the release commit, then fast-forward `master` to `develop`:
+
+   ```bash
+   git merge-base --is-ancestor origin/master develop   # must succeed: fast-forward only
+   git push origin develop:master
+   ```
+
+   `master` is the default branch: CodeQL and Dependabot only look at it. Skipping this step does
+   not fail anything — `master` just falls behind and the security tab keeps scanning old code (it
+   sat at v1.16.0 until v1.20.0).
+
+4. Create and push an annotated tag:
 
    ```bash
    git tag -a vX.Y.Z -m "release: vX.Y.Z"
    git push origin vX.Y.Z
    ```
 
-4. **Deploy workflow** (`.github/workflows/deploy.yml`) runs automatically on `v*.*.*` tag push:
+5. **Deploy workflow** (`.github/workflows/deploy.yml`) runs automatically on `v*.*.*` tag push:
    - Builds Docker image
    - Deploys to EC2 test environment
 
-5. Verify deployment in GitHub Actions and on the target server.
+6. Verify deployment in GitHub Actions and on the target server.
 
 ## CI vs deploy
 

@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- **Guía de release.** Añade el paso que mueve `master` a `develop` antes del tag. `master` es la rama que analizan CodeQL y Dependabot y se había quedado en la v1.16.0
+
 ## [1.20.0] — 2026-12-27
 
 ### Changed
