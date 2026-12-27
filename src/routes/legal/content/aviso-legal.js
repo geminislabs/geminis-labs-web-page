@@ -1,156 +1,96 @@
 // GENERADO AUTOMÁTICAMENTE — NO EDITAR A MANO.
 //
-// La fuente única de estos textos es el generador de documentos legales; de ahí
-// salen también los .docx de `docs/legal/` que revisa el abogado. Editar aquí
-// hace que la página publicada y el documento revisado digan cosas distintas,
-// que es exactamente el problema que este generador existe para evitar.
+// Fuente: 01 Corporativo GLL/03 Aviso legal GLL v1.5.docx
+// Paquete jurídico de Geminis Labs Latam (repo privado geminislabs-legal).
+// sha256 de la fuente: 618a94caf6c8bc9ebfe8b3ba0feefa2bae72d820a9a2502cd603617cbe2864a6
+//
+// Cualquier cambio se hace en el .docx (lo revisa el despacho) y se vuelve a
+// generar con scripts/generar.py. Editar aquí hace que la página publicada y el
+// documento revisado digan cosas distintas.
 
 export const doc = {
-	slug: 'aviso-legal',
-	titulo: 'Aviso Legal',
-	descripcion:
-		'Aviso Legal de Geminis Labs. Condiciones de acceso y uso de los sitios web, aplicaciones y plataformas digitales de Geminis Labs.',
-	actualizado: '6 de agosto de 2026',
-	intro: [
+	"slug": "aviso-legal",
+	"titulo": "Aviso Legal",
+	"subtitulo": "Geminis Labs Latam, S.A.P.I de C.V.",
+	"descripcion": "Aviso legal del sitio de Geminis Labs Latam: titularidad, uso del sitio, propiedad intelectual y jurisdicción.",
+	"version": "1.5",
+	"actualizado": "25 de agosto de 2026",
+	"intro": [],
+	"secciones": [
 		{
-			t: 'p',
-			text: 'El presente Aviso Legal regula las condiciones de acceso y uso de los sitios web, aplicaciones y plataformas digitales de Geminis Labs. Se complementa con los **Términos de Uso**, el **Aviso de Privacidad Integral** y la **Política de Cookies**.'
-		}
-	],
-	secciones: [
-		{
-			id: 'identidad',
-			num: '01',
-			titulo: 'Identidad del operador',
-			blocks: [
+			"id": "titularidad",
+			"num": "01",
+			"titulo": "Titularidad",
+			"blocks": [
 				{
-					t: 'table',
-					head: ['Dato', 'Información'],
-					rows: [
-						['Razón social', '[RAZÓN SOCIAL COMPLETA, S.A. DE C.V. / S. DE R.L. DE C.V.]'],
-						['Nombre comercial', 'Geminis Labs'],
-						['R.F.C.', '[REGISTRO FEDERAL DE CONTRIBUYENTES]'],
-						[
-							'Domicilio fiscal',
-							'[CALLE Y NÚMERO, COLONIA, ALCALDÍA/MUNICIPIO, C.P., ENTIDAD FEDERATIVA, MÉXICO]'
-						],
-						['Correo de contacto', 'contacto@geminislabs.com'],
-						['Asuntos de privacidad', 'privacidad@geminislabs.com']
-					]
+					"t": "p",
+					"text": "El sitio https://www.geminislabs.com y los servicios digitales son operados por Geminis Labs Latam, S.A.P.I de C.V., en adelante “Geminis Labs Latam” y/o “GLL”, con RFC GLL2608048D4 y domicilio en Calle Rigel número 85, Colonia Real Solare, C.P. 76246, El Marqués, Querétaro, México. Contacto: contacto@geminislabs.com."
 				}
 			]
 		},
 		{
-			id: 'naturaleza',
-			num: '02',
-			titulo: 'Naturaleza del servicio',
-			blocks: [
+			"id": "servicios",
+			"num": "02",
+			"titulo": "Servicios",
+			"blocks": [
 				{
-					t: 'p',
-					text: 'Geminis Labs es un **proveedor de tecnología**. Desarrolla y opera plataformas de monitoreo, localización, telemetría e integración de dispositivos. **No presta servicios de seguridad privada, custodia, rastreo de personas, recuperación de vehículos ni respuesta ante emergencias**, ni sustituye a las autoridades competentes.'
+					"t": "p",
+					"text": "Geminis Labs Latam es un proveedor de tecnología. La plataforma NEXUS, la API Orion y el producto Signum son soluciones distintas y se rigen, cuando corresponda, por documentos particulares. Salvo contratación expresa en contrario, Geminis Labs Latam no presta servicios de seguridad privada, custodia, recuperación de vehículos, vigilancia física, atención médica, diagnóstico, tratamiento o respuesta a emergencias."
 				}
 			]
 		},
 		{
-			id: 'limitaciones',
-			num: '03',
-			titulo: 'Limitaciones técnicas',
-			blocks: [
+			"id": "informacion",
+			"num": "03",
+			"titulo": "Información",
+			"blocks": [
 				{
-					t: 'p',
-					text: 'La información que muestran las plataformas **depende de dispositivos, redes de telecomunicaciones y proveedores ajenos al control de Geminis Labs**. La falta de cobertura, el agotamiento de batería, la manipulación o avería de un dispositivo, la latencia de red o la indisponibilidad de un proveedor pueden impedir que la información esté actualizada o disponible. **Los datos de ubicación son estimaciones de carácter referencial.**'
+					"t": "p",
+					"text": "La información mostrada por las soluciones puede depender de dispositivos, redes, sistemas de posicionamiento, cartografía, infraestructura y proveedores externos. La exactitud, oportunidad y disponibilidad pueden verse afectadas por cobertura, latencia, fallas técnicas, condiciones ambientales o información suministrada por terceros."
 				}
 			]
 		},
 		{
-			id: 'emergencia',
-			num: '04',
-			titulo: 'No es un servicio de emergencia',
-			blocks: [
+			"id": "propiedad-intelectual",
+			"num": "04",
+			"titulo": "Propiedad intelectual",
+			"blocks": [
 				{
-					t: 'p',
-					text: '**Las plataformas no deben utilizarse como fuente única ni principal para decisiones críticas** en materia de seguridad de personas, atención de emergencias, respuesta ante siniestros o robo de activos. Ante una emergencia debe acudirse a los servicios de emergencia competentes.'
+					"t": "p",
+					"text": "Los elementos del sitio y de las soluciones de Geminis Labs Latam, incluidos software, código, arquitectura, bases de datos, interfaces, diseños, textos, documentación, signos distintivos y materiales, se encuentran protegidos por la legislación aplicable y pertenecen a Geminis Labs Latam o a sus licenciantes. Queda prohibido su uso no autorizado."
 				}
 			]
 		},
 		{
-			id: 'uso-legal',
-			num: '05',
-			titulo: 'Uso legal del monitoreo',
-			blocks: [
+			"id": "privacidad",
+			"num": "05",
+			"titulo": "Privacidad",
+			"blocks": [
 				{
-					t: 'p',
-					text: '**El usuario o cliente es el único responsable del uso legal del monitoreo.** Geminis Labs actúa como proveedor tecnológico y **no valida automáticamente la legitimidad del monitoreo realizado por sus clientes**. Corresponde a estos contar con las autorizaciones legales necesarias para monitorear activos o personas cuando corresponda, informar a los titulares afectados y recabar el consentimiento exigible.'
+					"t": "p",
+					"text": "El tratamiento de datos personales se rige por el Aviso de Privacidad Integral y, cuando corresponda, por los avisos particulares de NEXUS o Signum. Para asuntos de privacidad: privacidad@geminislabs.com."
 				}
 			]
 		},
 		{
-			id: 'propiedad',
-			num: '06',
-			titulo: 'Propiedad intelectual e industrial',
-			blocks: [
+			"id": "enlaces",
+			"num": "06",
+			"titulo": "Enlaces",
+			"blocks": [
 				{
-					t: 'p',
-					text: 'Todos los elementos de los sitios y plataformas —código, arquitectura, bases de datos, diseño, interfaces, textos, contenidos audiovisuales y documentación— son titularidad de Geminis Labs o de sus licenciantes. Las marcas **Geminis Labs**, **NEXUS**, **Signum** y **Orion** y sus signos distintivos son [registradas / en trámite de registro]. **Queda prohibida su reproducción o uso no autorizado.**'
+					"t": "p",
+					"text": "El sitio puede contener enlaces o integrar servicios de terceros. Cuando una persona decida interactuar directamente con un tercero que determine sus propias finalidades, serán aplicables los términos y avisos de dicho tercero, sin perjuicio de las obligaciones que correspondan a Geminis Labs Latam respecto de sus personas encargadas."
 				}
 			]
 		},
 		{
-			id: 'terceros',
-			num: '07',
-			titulo: 'Enlaces y servicios de terceros',
-			blocks: [
+			"id": "cambios",
+			"num": "07",
+			"titulo": "Cambios",
+			"blocks": [
 				{
-					t: 'p',
-					text: 'Los Servicios pueden integrar o enlazar herramientas de terceros —señaladamente cartografía, notificaciones push, procesamiento de pagos e infraestructura en la nube—. **Geminis Labs no controla ni garantiza el contenido, la disponibilidad ni las políticas de dichos terceros**, cuyo uso queda sujeto a sus propios términos.'
-				}
-			]
-		},
-		{
-			id: 'seguridad',
-			num: '08',
-			titulo: 'Seguridad',
-			blocks: [
-				{
-					t: 'p',
-					text: 'Geminis Labs implementa medidas razonables de seguridad administrativas, técnicas y operativas, incluidas el control de acceso y autenticación, el cifrado de las comunicaciones, la segmentación de sistemas, el monitoreo y los registros de seguridad, y la mitigación de abuso. **Ningún sistema es completamente invulnerable.** El detalle se describe en el Aviso de Privacidad Integral.'
-				}
-			]
-		},
-		{
-			id: 'modificaciones',
-			num: '09',
-			titulo: 'Modificaciones',
-			blocks: [
-				{
-					t: 'p',
-					text: 'Geminis Labs podrá modificar el presente Aviso Legal en cualquier momento. La versión vigente se publicará en esta dirección con su fecha de actualización.'
-				}
-			]
-		},
-		{
-			id: 'legislacion',
-			num: '10',
-			titulo: 'Legislación aplicable y jurisdicción',
-			blocks: [
-				{
-					t: 'p',
-					text: 'Este Aviso Legal se rige por las **leyes federales de los Estados Unidos Mexicanos**. Cualquier controversia será sometida a los **tribunales competentes de Querétaro, Querétaro**, salvo disposición legal distinta.'
-				},
-				{
-					t: 'p',
-					text: '**Cuando el usuario tenga el carácter de consumidor** en términos de la Ley Federal de Protección al Consumidor, conservará el derecho a elegir entre la jurisdicción de su propio domicilio y la del domicilio de Geminis Labs.'
-				}
-			]
-		},
-		{
-			id: 'contacto',
-			num: '11',
-			titulo: 'Contacto',
-			blocks: [
-				{
-					t: 'p',
-					text: 'contacto@geminislabs.com · Asuntos de privacidad: privacidad@geminislabs.com'
+					"t": "p",
+					"text": "La versión vigente del presente Aviso se publicará en el sitio web de Geminis Labs Latam. Las modificaciones sustanciales se comunicarán por los medios razonablemente disponibles. Este Aviso se rige por las leyes de los Estados Unidos Mexicanos y las controversias se someterán a los tribunales competentes de Querétaro, Querétaro"
 				}
 			]
 		}

@@ -1,0 +1,61 @@
+{
+	"_": "GENERADO AUTOMÁTICAMENTE por geminislabs-legal/scripts/generar.py — no editar a mano.",
+	"documentos": [
+		{
+			"ruta": "/legal/privacidad",
+			"modulo": "privacidad.js",
+			"fuente": "01 Corporativo GLL/01 Aviso de privacidad integral GLL v1.5.docx",
+			"version": "1.5",
+			"actualizado": "25 de agosto de 2026",
+			"sha256": "c50e16bf500ca381f1499d4659a01c9213aaefabe732e13de57784033d46c268"
+		},
+		{
+			"ruta": "/legal/terminos",
+			"modulo": "terminos.js",
+			"fuente": "01 Corporativo GLL/02 Terminos de uso generales -sitio web- GLL v1.5.docx",
+			"version": "1.5",
+			"actualizado": "25 de agosto de 2026",
+			"sha256": "613bb8ee5d9fe27600e2b17364491e089b99a92c647a6eaef06f8d315ba4b36f"
+		},
+		{
+			"ruta": "/legal/aviso-legal",
+			"modulo": "aviso-legal.js",
+			"fuente": "01 Corporativo GLL/03 Aviso legal GLL v1.5.docx",
+			"version": "1.5",
+			"actualizado": "25 de agosto de 2026",
+			"sha256": "618a94caf6c8bc9ebfe8b3ba0feefa2bae72d820a9a2502cd603617cbe2864a6"
+		},
+		{
+			"ruta": "/legal/cookies",
+			"modulo": "cookies.js",
+			"fuente": "02 NEXUS/02 Politica de cookies NEXUS v1.5.docx",
+			"version": "1.5",
+			"actualizado": "25 de agosto de 2026",
+			"sha256": "fd350c4ed106bac2695d6882827dceebe7cfe536c06b2e7d79f7b63454f50d87"
+		},
+		{
+			"ruta": "/legal/nexus/privacidad",
+			"modulo": "nexus-privacidad.js",
+			"fuente": "02 NEXUS/01 Aviso de privacidad NEXUS v1.5.docx",
+			"version": "1.5",
+			"actualizado": "25 de agosto de 2026",
+			"sha256": "95526a34462f5496f65bd67edbf8f4b24b8ebb0735d0d9950e9a014488a5ad3d"
+		},
+		{
+			"ruta": "/legal/nexus/terminos",
+			"modulo": "nexus-terminos.js",
+			"fuente": "02 NEXUS/03 Terminos y condiciones NEXUS v1.5.docx",
+			"version": "1.5",
+			"actualizado": "25 de agosto de 2026",
+			"sha256": "54243be52d4df6aea6d7e978dfaaa9425c3d639cd6755630aa64fdaa4811ae0e"
+		},
+		{
+			"ruta": "/legal/orion/condiciones",
+			"modulo": "orion-condiciones.js",
+			"fuente": "03 ORION/01 Condiciones de uso API ORION v1.1.docx",
+			"version": "1.1",
+			"actualizado": "25 de agosto de 2026",
+			"sha256": "506e6b65d21d272c68027bb6540855c483440afd4688c7da2e12c051c1d40bf2"
+		}
+	]
+}

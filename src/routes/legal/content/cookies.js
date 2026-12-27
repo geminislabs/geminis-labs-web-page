@@ -1,317 +1,93 @@
 // GENERADO AUTOMÁTICAMENTE — NO EDITAR A MANO.
 //
-// La fuente única de estos textos es el generador de documentos legales; de ahí
-// salen también los .docx de `docs/legal/` que revisa el abogado. Editar aquí
-// hace que la página publicada y el documento revisado digan cosas distintas,
-// que es exactamente el problema que este generador existe para evitar.
+// Fuente: 02 NEXUS/02 Politica de cookies NEXUS v1.5.docx
+// Paquete jurídico de Geminis Labs Latam (repo privado geminislabs-legal).
+// sha256 de la fuente: fd350c4ed106bac2695d6882827dceebe7cfe536c06b2e7d79f7b63454f50d87
+//
+// Cualquier cambio se hace en el .docx (lo revisa el despacho) y se vuelve a
+// generar con scripts/generar.py. Editar aquí hace que la página publicada y el
+// documento revisado digan cosas distintas.
 
 export const doc = {
-	slug: 'cookies',
-	titulo: 'Política de Cookies',
-	descripcion:
-		'Política de Cookies de Geminis Labs. Qué almacenamos en tu navegador en NEXUS y Signum, con qué finalidad y cómo eliminarlo. Sin analítica ni publicidad.',
-	actualizado: '6 de agosto de 2026',
-	intro: [
+	"slug": "cookies",
+	"titulo": "Política de Cookies y Tecnologías de Almacenamiento",
+	"subtitulo": "NEXUS · Plataforma de monitoreo y gestión de flotas",
+	"descripcion": "Qué cookies y tecnologías de almacenamiento usa NEXUS, para qué sirven y cómo deshabilitarlas.",
+	"version": "1.5",
+	"actualizado": "25 de agosto de 2026",
+	"intro": [],
+	"secciones": [
 		{
-			t: 'p',
-			text: 'Esta política describe las cookies y demás tecnologías de almacenamiento que utilizan las plataformas de Geminis Labs, su finalidad, su duración y la forma de gestionarlas.'
-		},
-		{
-			t: 'accept',
-			text: 'Las plataformas de Geminis Labs no utilizan cookies de analítica, publicidad ni perfilamiento. Todo el almacenamiento es técnico o de preferencias configuradas por el propio usuario.'
-		}
-	],
-	secciones: [
-		{
-			id: 'responsable',
-			num: '01',
-			titulo: 'Responsable',
-			blocks: [
+			"id": "responsable",
+			"num": "01",
+			"titulo": "Responsable",
+			"blocks": [
 				{
-					t: 'table',
-					head: ['Dato', 'Información'],
-					rows: [
-						['Razón social', '[RAZÓN SOCIAL COMPLETA, S.A. DE C.V. / S. DE R.L. DE C.V.]'],
-						['Nombre comercial', 'Geminis Labs'],
-						['R.F.C.', '[REGISTRO FEDERAL DE CONTRIBUYENTES]'],
-						[
-							'Domicilio fiscal',
-							'[CALLE Y NÚMERO, COLONIA, ALCALDÍA/MUNICIPIO, C.P., ENTIDAD FEDERATIVA, MÉXICO]'
-						],
-						['Correo de contacto', 'contacto@geminislabs.com'],
-						['Asuntos de privacidad', 'privacidad@geminislabs.com']
-					]
+					"t": "p",
+					"text": "Geminis Labs Latam, S.A.P.I de C.V., en adelante “Geminis Labs Latam” y/o “GLL”, con RFC GLL2608048D4 y domicilio en Calle Rigel número 85, Colonia Real Solare, C.P. 76246, El Marqués, Querétaro, México, opera NEXUS."
 				}
 			]
 		},
 		{
-			id: 'marco',
-			num: '02',
-			titulo: 'Marco normativo',
-			blocks: [
+			"id": "tecnologias",
+			"num": "02",
+			"titulo": "Tecnologías",
+			"blocks": [
 				{
-					t: 'ul',
-					items: [
-						'**LFPDPPP**, publicada en el DOF el 20 de marzo de 2025 y en vigor desde el 21 de marzo de 2025.',
-						'**Reglamento de la LFPDPPP** (DOF 21/12/2011), aplicable supletoriamente en lo que no contravenga la ley vigente.',
-						'**Lineamientos del Aviso de Privacidad** (DOF 17/01/2013), que regulan el uso de mecanismos en medios remotos o locales de comunicación electrónica —cookies, web beacons y análogos—.'
-					]
+					"t": "p",
+					"text": "NEXUS utiliza almacenamiento local y de sesión para autenticación, mantenimiento de la sesión, selección del espacio de trabajo y preferencias de interfaz. No utiliza cookies ni tecnologías propias con fines publicitarios, de perfilamiento comercial o publicidad conductual. No utiliza Google Analytics, Google Tag Manager, Meta Pixel, Hotjar ni herramientas equivalentes."
 				},
 				{
-					t: 'p',
-					text: 'La autoridad competente es la **Secretaría Anticorrupción y Buen Gobierno**, que asumió las atribuciones del extinto INAI tras la reforma constitucional de diciembre de 2024.'
+					"t": "p",
+					"text": "Para autenticación y sesión pueden utilizarse los identificadores técnicos token, refresh_token, id_token, token_expires_at, user y nexus-workspace. Para preferencias de interfaz pueden utilizarse nexus-theme, app_theme y nexus_onboarding_complete. Los identificadores de autenticación y sesión son necesarios para el funcionamiento de la plataforma. Las preferencias únicamente conservan configuraciones elegidas por el usuario."
 				}
 			]
 		},
 		{
-			id: 'que-son',
-			num: '03',
-			titulo: 'Qué son y qué alcanza esta política',
-			blocks: [
+			"id": "terceros",
+			"num": "03",
+			"titulo": "Terceros",
+			"blocks": [
 				{
-					t: 'p',
-					text: 'Una **cookie** es un archivo que un sitio descarga en el equipo del usuario para almacenar información recuperable posteriormente. La normativa mexicana no se limita a las cookies: alcanza a **cualquier mecanismo que recabe información de manera automática y simultánea** al contacto del titular con el medio. Por ello esta política cubre también:'
+					"t": "p",
+					"text": "Google Maps Platform se utiliza para cartografía, ubicación de unidades, rutas y zonas geográficas. Al cargar un mapa, Google puede recibir la dirección IP y datos técnicos del navegador o dispositivo necesarios para prestar y proteger el servicio. Geminis Labs Latam no utiliza Google Maps para publicidad, perfilamiento ni analítica de comportamiento."
 				},
 				{
-					t: 'ul',
-					items: [
-						'**localStorage**: almacenamiento persistente en el navegador, que **no se envía automáticamente al servidor** en cada petición.',
-						'**sessionStorage**: equivalente pero volátil; **se borra al cerrar la pestaña o el navegador**.',
-						'**Cookies de terceros** establecidas por proveedores externos integrados en las plataformas.'
-					]
+					"t": "p",
+					"text": "Firebase Cloud Messaging y Apple Push Notification service intervienen únicamente en las aplicaciones móviles para entregar notificaciones push. No forman parte de la página web de NEXUS y no se utilizan para analítica. En iOS la analítica se encuentra desactivada."
 				}
 			]
 		},
 		{
-			id: 'declaracion',
-			num: '04',
-			titulo: 'Declaración general',
-			blocks: [
+			"id": "control",
+			"num": "04",
+			"titulo": "Control",
+			"blocks": [
 				{
-					t: 'ul',
-					items: [
-						'Las plataformas de Geminis Labs **no utilizan cookies ni almacenamiento propio con fines publicitarios, de perfilamiento comercial ni de publicidad conductual**.',
-						'**No se incorporan herramientas de analítica web de terceros** (Google Analytics, Google Tag Manager, Meta Pixel, Hotjar u otras equivalentes).',
-						'**No se comercializa ni comparte** con terceros la información almacenada en el dispositivo con fines de mercadotecnia.',
-						'El almacenamiento es **técnico y estrictamente necesario** para la autenticación y el mantenimiento de la sesión, o responde a **preferencias de personalización** configuradas por el propio usuario.'
-					]
+					"t": "p",
+					"text": "Las tecnologías estrictamente necesarias por motivos técnicos se utilizan sin una aceptación adicional, ya que su bloqueo impide o afecta la funcionalidad correspondiente. Las preferencias almacenadas localmente pueden eliminarse desde la configuración del navegador. Si se incorporan tecnologías analíticas, publicitarias o de perfilamiento no necesarias, Geminis Labs Latam actualizará esta Política e implementará los mecanismos de información y control que resulten aplicables."
 				}
 			]
 		},
 		{
-			id: 'nexus',
-			num: '05',
-			titulo: 'NEXUS — almacenamiento utilizado',
-			blocks: [
+			"id": "privacidad",
+			"num": "05",
+			"titulo": "Privacidad",
+			"blocks": [
 				{
-					t: 'h3',
-					text: 'Técnico necesario (autenticación y sesión)'
-				},
-				{
-					t: 'p',
-					text: '**Indispensable**: permite verificar la identidad, mantener la sesión y evitar reintroducir credenciales. **Su deshabilitación impide el uso del servicio.**'
-				},
-				{
-					t: 'table',
-					head: ['Identificador', 'Tecnología', 'Finalidad', 'Duración'],
-					rows: [
-						[
-							'token',
-							'localStorage',
-							'Token de acceso (JWT) que acredita la sesión autenticada ante las API.',
-							'Hasta el cierre de sesión o su expiración'
-						],
-						[
-							'refresh_token',
-							'localStorage',
-							'Token de renovación que prolonga la sesión sin pedir credenciales.',
-							'Hasta el cierre de sesión o su expiración'
-						],
-						[
-							'id_token',
-							'localStorage',
-							'Token de identidad con los datos identificativos básicos de la cuenta.',
-							'Hasta el cierre de sesión o su expiración'
-						],
-						[
-							'token_expires_at',
-							'localStorage',
-							'Marca de caducidad de la sesión; permite cerrarla automáticamente.',
-							'Hasta el cierre de sesión o su expiración'
-						],
-						[
-							'user',
-							'localStorage',
-							'Datos básicos del perfil autenticado (identificador, nombre, rol).',
-							'Hasta el cierre de sesión'
-						],
-						[
-							'nexus-workspace',
-							'sessionStorage',
-							'Espacio de trabajo o cliente activo durante la navegación.',
-							'Sesión'
-						]
-					]
-				},
-				{
-					t: 'h3',
-					text: 'Preferencias y personalización'
-				},
-				{
-					t: 'p',
-					text: '**No identifican a personas físicas ni permiten seguimiento.** Su eliminación no impide el uso del servicio: restablece los valores por omisión.'
-				},
-				{
-					t: 'table',
-					head: ['Identificador', 'Tecnología', 'Finalidad', 'Duración'],
-					rows: [
-						[
-							'nexus-theme',
-							'localStorage',
-							'Modo de visualización elegido (claro u oscuro); se lee antes del renderizado para evitar parpadeos.',
-							'Persistente'
-						],
-						[
-							'app_theme',
-							'localStorage',
-							'Preferencia de tema en módulos heredados de la interfaz.',
-							'Persistente'
-						],
-						[
-							'nexus_onboarding_complete',
-							'localStorage',
-							'Indica que el tutorial de bienvenida ya se completó.',
-							'Persistente'
-						]
-					]
+					"t": "p",
+					"text": "La información asociada a la sesión, incluida la dirección IP y los identificadores técnicos, puede constituir dato personal. Las finalidades, proveedores, conservación y ejercicio de derechos se regulan en el Aviso de Privacidad de NEXUS y en el Aviso de Privacidad Integral de Geminis Labs Latam."
 				}
 			]
 		},
 		{
-			id: 'signum',
-			num: '06',
-			titulo: 'Signum — cookies utilizadas',
-			blocks: [
+			"id": "cambios",
+			"num": "06",
+			"titulo": "Cambios",
+			"blocks": [
 				{
-					t: 'p',
-					text: 'Signum instala cookies **únicamente al iniciar sesión**. Todas llevan los atributos httpOnly, secure, sameSite lax y el prefijo __Host-, que las restringe a su propio subdominio e impide compartirlas con el resto de la infraestructura corporativa.'
-				},
-				{
-					t: 'table',
-					head: ['Cookie', 'Finalidad', 'Duración'],
-					rows: [
-						['__Host-signum_session', 'Mantiene la sesión iniciada en el portal.', '30 días'],
-						['__Host-signum_admin', 'Mantiene la sesión del panel interno del equipo.', '8 horas']
-					]
-				},
-				{
-					t: 'p',
-					text: '**La página pública accesible mediante código QR no instala cookie alguna**, no ejecuta JavaScript y no carga recursos de terceros: nadie observa quién consulta una ficha.'
-				}
-			]
-		},
-		{
-			id: 'terceros',
-			num: '07',
-			titulo: 'Servicios de terceros',
-			blocks: [
-				{
-					t: 'p',
-					text: 'Los siguientes proveedores pueden establecer cookies o acceder a información del dispositivo. **Geminis Labs no controla dichas tecnologías**, regidas por las políticas de sus titulares.'
-				},
-				{
-					t: 'table',
-					head: ['Proveedor', 'Finalidad', 'Observaciones'],
-					rows: [
-						[
-							'**Google Maps Platform**',
-							'Cartografía, geolocalización de unidades, rutas y zonas geográficas.',
-							'Puede establecer cookies en dominios de Google y recibir la dirección IP, con fines de seguridad, prevención del fraude y control de cuotas. Técnica necesaria para la funcionalidad principal.'
-						],
-						[
-							'**Google Fonts**',
-							'Tipografías de determinados módulos de la interfaz.',
-							'Implica la comunicación de la dirección IP a Google. **No instala cookies de seguimiento.**'
-						]
-					]
-				}
-			]
-		},
-		{
-			id: 'consentimiento',
-			num: '08',
-			titulo: 'Régimen de consentimiento en México',
-			blocks: [
-				{
-					t: 'p',
-					text: '**La legislación mexicana no exige un panel o banner de consentimiento de cookies.** Los Lineamientos del Aviso de Privacidad establecen un régimen de transparencia: cuando se utilizan mecanismos que recaban datos personales de manera automática y simultánea, debe informarse al titular mediante comunicación o advertencia visible, señalando su uso, que por su medio se obtienen datos personales y **la forma de deshabilitarlos, salvo que sean necesarios por motivos técnicos**.'
-				},
-				{
-					t: 'ul',
-					items: [
-						'El almacenamiento técnico es **necesario por motivos técnicos** y queda comprendido en la excepción: no puede deshabilitarse sin impedir el funcionamiento.',
-						'El almacenamiento de preferencias **puede eliminarse libremente**, sin consecuencia sobre la prestación.'
-					]
-				},
-				{
-					t: 'p',
-					text: 'Si en el futuro se incorporan cookies analíticas, publicitarias o de finalidad no necesaria, **se implementarán previamente los mecanismos de información y deshabilitación correspondientes** y se actualizará este documento.'
-				}
-			]
-		},
-		{
-			id: 'gestion',
-			num: '09',
-			titulo: 'Cómo gestionarlas y eliminarlas',
-			blocks: [
-				{
-					t: 'ul',
-					items: [
-						'**Cerrando sesión**, lo que elimina de inmediato los tokens de autenticación y las cookies de sesión.',
-						'**Cerrando el navegador o la pestaña**, lo que elimina el contenido de sessionStorage.',
-						'Desde la **configuración del navegador**: Chrome, Firefox, Edge, Safari u Opera, siguiendo la documentación oficial de cada fabricante.'
-					]
-				},
-				{
-					t: 'p',
-					text: '**Advertencia**: bloquear o eliminar el almacenamiento técnico provoca el cierre de sesión y **la imposibilidad de acceder a las plataformas**. La página pública de Signum, en cambio, seguirá funcionando con normalidad.'
-				}
-			]
-		},
-		{
-			id: 'privacidad',
-			num: '10',
-			titulo: 'Relación con el Aviso de Privacidad',
-			blocks: [
-				{
-					t: 'p',
-					text: 'Parte de la información descrita constituye datos personales. El régimen completo —finalidades, plazos de conservación, transferencias y procedimiento de derechos ARCO— se detalla en el **Aviso de Privacidad Integral**, disponible en /legal/privacidad, que forma parte integrante de esta política.'
-				},
-				{
-					t: 'p',
-					text: 'El titular puede ejercer sus derechos ARCO y revocar su consentimiento escribiendo a **privacidad@geminislabs.com**, y acudir ante la **Secretaría Anticorrupción y Buen Gobierno** si considera que sus derechos no fueron debidamente atendidos.'
-				}
-			]
-		},
-		{
-			id: 'cambios',
-			num: '11',
-			titulo: 'Actualizaciones',
-			blocks: [
-				{
-					t: 'p',
-					text: 'Las modificaciones se publicarán en esta dirección con la fecha de última actualización y, cuando el cambio sea sustancial, mediante aviso destacado dentro de las plataformas.'
-				}
-			]
-		},
-		{
-			id: 'contacto',
-			num: '12',
-			titulo: 'Contacto',
-			blocks: [
-				{
-					t: 'p',
-					text: 'privacidad@geminislabs.com'
+					"t": "p",
+					"text": "La versión vigente se publicará en https://www.geminislabs.com/legal/cookies o en el enlace que la sustituya. Los cambios sustanciales se comunicarán dentro de la plataforma o por otro medio disponible. Asuntos de privacidad: privacidad@geminislabs.com."
 				}
 			]
 		}
